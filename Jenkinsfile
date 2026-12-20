@@ -34,7 +34,7 @@ String branchName
 String nodeVersion
 
 library(
-    identifier: 'jenkins-lib-common@v5.6.9',
+    identifier: 'jenkins-lib-common@v5.6.10',
     retriever: modernSCM([
         $class: 'GitSCMSource',
         credentialsId: 'jenkins-integration-with-github-account',
